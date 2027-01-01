@@ -1,7 +1,7 @@
 /* The isBadVersion API is defined in the parent class VersionControl.
       boolean isBadVersion(int version); */
 
-
+    
 
 ////// binar search algo lgega 
 public class Solution extends VersionControl {
@@ -11,7 +11,8 @@ public class Solution extends VersionControl {
    int hi=n;
    int ans=0;
        while(lo<=hi){
-       int mid=lo+ (hi-lo)/2;
+       int mid=lo+ (hi-lo)/2; //////  ye formula dyan rkho bhot imp hai number 
+                            ////// overflow se bachaega ...
         if( isBadVersion(mid)){
             ans=mid;
             hi=mid-1;
